@@ -30,7 +30,7 @@ while points < 100:
             print("You leveled up! Current level:", level)
             print("")
             break
-
+print("Each question you answer rewards you will 75 points and will go to 100 points! later but dont get too excited as the questions will get progressively harder and start generating you less points over time")
 # Level 2 loop
 while points < 250:
     for q, correct in questions_lvl2:
@@ -63,4 +63,22 @@ while points < 750:
             level += 1
             print("You leveled up! Current level:", level)
             break
+
+print ("you reached level 4 now the questions you complete from here are only gonna give you 50 points get to working")
+#level 4 loop
+while points < 1000:
+    for q, correct in questions_lvl4:
+        answer - input(q + " ")
+        if answer.lower() == correct.lower():
+            points += 50
+            print("Correct!")
+        else:
+            print("youre traaaash kiid the answer was:", correct)
+        if points == 900:
+            print("youre at 900 points just two more to go until your next level")
+        if points >= 1000:
+            print ("Congrats onmaking it to 1000 points!!!")
+            level += 1
+            print("You made it to 1000 points you made it to level 4!")  
+
 
