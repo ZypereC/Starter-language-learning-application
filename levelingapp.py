@@ -9,8 +9,9 @@ questions_lvl3 = [("can you translate 'hola ninos'?", "hello boys"),
                   ("what does 'gracias ninos' mean?", "thank you boys"),
                   ("what does 'gracias ninas' mean?", "thank you girls"),
                   ("what does 'gracias nino' mean?", "thank you boy")]
+questions_lvl4 = [("
 
-
+questions_lvl5 = [("
 points = 0
 level = 0
 
@@ -79,6 +80,22 @@ while points < 1000:
         if points >= 1000:
             print ("Congrats onmaking it to 1000 points!!!")
             level += 1
-            print("You made it to 1000 points you made it to level 4!")  
+            print("You made it to 1000 points you made it to level 4!")
+
+#level 5 loop
+while points < 1500:
+    for q, correct in questions_lvl5:
+        answer = input (q + " ")
+        if answer.lower() == correct.lower():
+            points += 50
+            print("correct!")
+        else:
+            print("You got it wrong the answer was:", correct)
+        if points == 1250:
+            print("youre halfway to the next level keep going!")
+        if points >= 1500:
+            print("you made it to level five!")
+            level += 1
+
 
 
